@@ -2,8 +2,8 @@
 Contributors: lwplugins
 Tags: lms, courses, lessons, headless, rest-api
 Requires at least: 6.6
-Tested up to: 7.1
-Stable tag: 2.0.4
+Tested up to: 7.2
+Stable tag: 2.0.5
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -138,6 +138,10 @@ Yes. `wp lw-lms migrate-learndash` copies LearnDash courses and lessons (with se
 4. REST API response example
 
 == Changelog ==
+
+= 2.0.5 =
+* Update: Tested up to WordPress 7.2.
+* Update: Development dependencies updated for open security advisories (build tooling only; the plugin code is unchanged).
 
 = 2.0.4 =
 * Fix: Course and lesson files: only files you may edit, or that already belong to a course or lesson you may edit, are kept when saving.
